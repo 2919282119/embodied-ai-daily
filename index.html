@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>具身智能前沿动态时间轴</title>
+<style>
+:root{--bg:#edf2f7;--paper:#fff;--ink:#173451;--muted:#51687e;--line:#c5d3e1;--accent:#245fc1}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei UI","Microsoft YaHei",sans-serif;line-height:1.8}a{color:var(--accent);text-underline-offset:4px}a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #245fc1;outline-offset:4px}header{max-width:1180px;margin:auto;padding:64px 32px 36px}h1{font-size:clamp(30px,5vw,58px);line-height:1.25;margin:0 0 24px;letter-spacing:-1px}header p{max-width:760px;margin:12px 0}.range{font-family:Bahnschrift,sans-serif;color:var(--accent);font-size:21px}.notice{border-left:4px solid var(--accent);padding:12px 20px;background:#e0e9f4;font-size:14px}.toolbar{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px}label{font-size:14px}input,select{display:block;font:inherit;background:white;color:var(--ink);border:1px solid #91a6bb;border-radius:6px;padding:10px 14px;min-height:46px}input{width:300px;max-width:100%}main{max-width:1180px;margin:auto;padding:0 32px 64px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:32px}nav{position:sticky;top:24px;align-self:start;border-left:2px solid var(--line)}nav a{display:block;padding:6px 15px;text-decoration:none;font-family:Bahnschrift,sans-serif}nav a:hover{background:#dce6f1}.day{display:grid;grid-template-columns:115px minmax(0,1fr);gap:24px;scroll-margin-top:24px}.day h2{font:27px Bahnschrift,sans-serif;margin:24px 0;position:relative}.day h2:after{content:"";position:absolute;right:-31px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}h2 small{display:block;font-size:14px;color:var(--muted);margin-top:10px}.day>div{border-left:2px solid var(--line);padding-left:30px}article{background:var(--paper);padding:26px 30px;margin:0 0 20px;border-radius:4px 16px 16px 4px}h3{font-size:23px;line-height:1.5;margin:4px 0 16px}.meta,.basis{font-size:13px;color:var(--muted)}.meta{margin:0}.lead{font-size:16px;max-width:70ch}.basis{padding-top:12px;border-top:1px solid #e1e8ef}summary{cursor:pointer;color:var(--accent);padding:8px 0}.body{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;padding:16px 0}.sources{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14px}footer{padding:24px 32px;max-width:1180px;margin:auto;color:var(--muted);font-size:13px}#count{color:var(--muted);font-size:14px}#empty{padding:30px;background:white}[hidden]{display:none!important}@media(max-width:760px){header{padding:32px 20px 24px}main{display:block;padding:0 20px 30px}nav{position:static;display:flex;overflow:auto;border-left:0;border-bottom:1px solid var(--line);margin-bottom:20px}nav a{white-space:nowrap}.day{grid-template-columns:1fr;gap:0}.day h2{margin:15px 0}.day h2 small{display:inline;margin-left:12px}.day h2:after{display:none}.day>div{padding-left:15px}article{padding:20px}h3{font-size:21px}.toolbar label{width:100%}input,select{width:100%}}@media print{nav,.toolbar{display:none}main{display:block}article{break-inside:avoid}body{background:white}}
+</style></head><body><header><p class="range">具身智能日报 · 持续更新档案</p><h1>具身智能前沿动态时间轴</h1><p>从机器人模型到真实世界应用，按事件日期串起每日进展。保留技术背景，也保留尚未被验证的边界。</p><p class="notice">这是持续积累的日报档案，当前共 24 条事件。日期与事实沿用原日报，未在本次独立复核；仅有报道日期的条目明确标注。预告不代表完成，论文结果不代表独立验证。原文图片和部分图表数据无法从会话文本恢复。</p><div class="toolbar"><label>查找事件<input id="search" type="search" placeholder="模型、公司、论文或关键词"></label><label>日报收录日期<select id="report"><option value="">全部日期</option>2026-12-04</option><option>2026-12-03</option><option>2026-12-02</option><option>2026-12-01</option></select></label></div><p id="count" role="status">显示 24 条事件</p></header><main><nav aria-label="事件日期"><a href="#d2026-12-03">12 / 03</a><a href="#d2026-12-02">12 / 02</a><a href="#d2026-12-01">12 / 01</a><a href="#d2026-11-30">11 / 30</a><a href="#d2026-11-29">11 / 29</a><a href="#d2026-11-27">11 / 27</a><a href="#d2026-11-26">11 / 26</a><a href="#d2026-11-18">11 / 18</a></nav><div id="timeline"><section id="d2026-12-03" class="day"><h2><time datetime="2026-12-03">12 / 03</time><small>2026</small></h2><div><article data-report="2026-12-04" id="2026-12-04-03"><p class="meta">收录于 2026-12-04 日报</p><h3>德国 Olivaw 获种子轮融资：为不同机器人建立统一 Agent 管理层</h3><p class="lead">德国机器人初创公司 Olivaw 完成由 b2venture 领投的种子轮融资，具体金额未披露。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月3日 · 德国慕尼黑 · 商业机器人编排
+
+德国机器人初创公司 Olivaw 完成由 b2venture 领投的种子轮融资，具体金额未披露。
+
+其平台据报道已经支持20多家机器人厂商，并能够连接电梯、门禁、消防和其他建筑设施。客户覆盖机场、医院、酒店等商业场景。
+
+统一机器人 Agent 调度平台
+
+任务分配、权限、状态监控、故障处理
+
+物理环境基础设施
+
+电梯
+
+门禁
+
+地图
+
+安全系统
+
+机器人统一编排平台的概念示意。
+
+通俗理解： 假设一家酒店有五台配送机器人、三台清洁机器人，而且来自不同厂商。当它们同时需要使用电梯时，就需要一个统一的调度系统协调资源。
+
+这实际上是 Agent、分布式系统、物联网和机器人技术的结合。
+
+商业化阶段： 据报道已有付费客户，但更高级的自主故障处理 Agent 仍属于研发目标，未见独立运营效率评估。
+
+学习价值：★★★★★
+
+具身智能行业并不是只有模型训练岗位。多机器人调度、Agent 编排、设备管理、任务队列和故障恢复，同样是值得关注的软件工程方向。
+
+来源：
+
+三、情感陪伴与亲密陪伴机器人</div></details><div class="sources"><a href="https://tech.eu/2026/12/03/munichs-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets/" target="_blank" rel="noopener noreferrer">Tech.eu 融资报道</a></div></article></div></section><section id="d2026-12-02" class="day"><h2><time datetime="2026-12-02">12 / 02</time><small>2026</small></h2><div><article data-report="2026-12-04" id="2026-12-04-05"><p class="meta">收录于 2026-12-04 日报</p><h3>Forgis 联合 NVIDIA 推进工业机器人力控数据采集</h3><p class="lead">Forgis 与 NVIDIA 计划于12月11日至13日举行 Physical AI Hackathon，使用真实工业机器人开展线缆插入、装配及检测任务。</p><p class="basis">日期依据：原日报标注的报道／公告日期；事件实际发生日未独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">瑞士苏黎世 · 12月2日社区公告 · 12月3日资讯收录
+
+Forgis 与 NVIDIA 计划于12月11日至13日举行 Physical AI Hackathon，使用真实工业机器人开展线缆插入、装配及检测任务。
+
+活动计划记录力与扭矩数据，并将实验记录整理为开放数据集和评测基准。
+
+为什么力控非常重要？
+
+精密插接任务中的力反馈原理示意。
+
+人类闭着眼睛也能通过手部触觉感受到插头是否对准，而机器人如果仅依靠视觉，可能无法判断零件是否卡住。
+
+未来高精度工业机器人需要融合视觉、触觉、力传感器和运动控制数据。
+
+当前阶段： 活动预告，尚未举行，相关数据集也尚未正式开放，不能视为已经发布的训练资源。
+
+本地学习建议： 使用 MuJoCo 模拟机械臂接触物体的过程，尝试记录接触力、位置、姿态和动作，理解视觉之外的 Observation 数据。
+
+原始来源：</div></details><div class="sources"><a href="https://discourse.openrobotics.org/t/forgis-x-nvidia-physical-ai-hackathon-zurich-11-13-dec/60508" target="_blank" rel="noopener noreferrer">Open Robotics 社区活动公告</a></div></article><article data-report="2026-12-04" id="2026-12-04-04"><p class="meta">收录于 2026-12-04 日报</p><h3>中国拟制定人形机器人伦理强制性国家标准</h3><p class="lead">工信部公布九项人形机器人相关强制性国家标准制修订计划，公示期为12月3日至9日。其中涉及伦理设计、机械安全、电气安全及个人信息保护。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月2日发布 · 12月3日开始公示 · 中国 · 工信部官方来源
+
+这条消息对于情感陪伴机器人、性爱及亲密陪伴机器人、老人照护机器人等行业尤其重要。
+
+工信部公布九项人形机器人相关强制性国家标准制修订计划，公示期为12月3日至9日。其中涉及伦理设计、机械安全、电气安全及个人信息保护。
+
+据新华社报道，拟制定的伦理标准涉及以下要求：
+
+| 拟规范方向 | 对机器人开发的影响 |
+|--------|--------|
+| 机器人身份透明 | 不应让用户误以为正在与真人交流 |
+| 限制过度情感陪伴 | 防止系统诱导用户产生情感依赖 |
+| 亲密肢体交互确认 | 建立用户主动同意机制 |
+| 情感模式一键关闭 | 用户可以随时退出情感交互 |
+| 生物特征保护 | 对敏感数据实施加密与权限控制 |
+| 私密场景保护 | 限制不必要的感知与数据采集 |
+| 报废数据销毁 | 防止设备转售或报废后泄露隐私 |
+
+注意：目前属于国家标准立项征求意见阶段，并不是已经正式生效的强制性标准。
+
+从技术角度看，未来陪伴机器人需要什么？
+
+情感陪伴 Agent
+
+对话、人格、长期记忆、情绪推测
+
+独立安全与权限层
+
+机器人动作与交互系统
+
+语音、表情、身体动作、柔性控制
+
+建议采用独立安全控制层，而不是仅依靠大模型提示词约束行为。
+
+学习价值：★★★★★
+
+可以尝试为陪伴 Agent 实现 Consent State Machine（同意状态机）、权限管理、记忆删除以及交互终止机制。
+
+这些都是软件层面的工作，不需要真实机器人。
+
+原始来源： ·</div></details><div class="sources"><a href="https://wap.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html" target="_blank" rel="noopener noreferrer">工信部官方公示</a><a href="https://www3.xinhuanet.com/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html" target="_blank" rel="noopener noreferrer">新华社详细报道</a></div></article><article data-report="2026-12-04" id="2026-12-04-02"><p class="meta">收录于 2026-12-04 日报</p><h3>TorchCodec 1.0：LeRobot 背后的多模态数据处理工具</h3><p class="lead">PyTorch 正式发布 TorchCodec 1.0。它负责将视频、音频和图片转换为 PyTorch Tensor，也支持反向编码。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月2日官方发布 · 国际开源生态 · 近期技术补充
+
+PyTorch 正式发布 TorchCodec 1.0。它负责将视频、音频和图片转换为 PyTorch Tensor，也支持反向编码。
+
+LeRobot、Transformers、vLLM 等框架已经使用 TorchCodec 处理多模态数据。
+
+新版本允许开发者更细粒度地控制上述处理流程，包括多线程解码、原始 YUV 数据访问和自定义颜色转换。
+
+官方还尝试让 Coding Agent 自动优化视频处理流水线，相比简单基线获得了1.4—1.9倍的速度表现。
+
+为什么重要： 训练机器人模型时，GPU 不仅可能受限于计算能力，还可能因为视频读取太慢而等待数据。优化数据加载可以提高训练效率。
+
+本地实践：★★★★★
+
+```python
+from torchcodec.decoders import VideoDecoder
+
+decoder = VideoDecoder(
+    &quot;robot_demo.mp4&quot;,
+    device=&quot;cpu&quot;
+)
+
+frame = decoder[0]
+
+print(frame.shape)
+print(frame.dtype)
+```
+
+安装命令：
+
+```bash
+pip install torchcodec
+```
+
+后续可以比较 CPU 与 GPU 解码速度，并观察 GPU 利用率和显存占用。
+
+原始来源：
+
+二、全球产业动态</div></details><div class="sources"><a href="https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/" target="_blank" rel="noopener noreferrer">PyTorch 官方博客</a></div></article><article data-report="2026-12-04" id="2026-12-04-01"><p class="meta">收录于 2026-12-04 日报</p><h3>生数科技 Motubrain 2.0：不修改模型权重，也能让机器人持续进步</h3><p class="lead">生数科技开放了 Motubrain 2.0 的多项资源，将世界动作模型与可编辑的 Agent 编排框架结合起来。</p><p class="basis">日期依据：开源报道日期；技术报告为11月24日</p><details><summary>阅读技术解读与验证局限</summary><div class="body">中国 · 12月3日资讯收录 · 12月2日开源报道 · 原始技术报告11月24日
+
+这是本期最值得深入研究的项目。
+
+生数科技开放了 Motubrain 2.0 的多项资源，将世界动作模型与可编辑的 Agent 编排框架结合起来。
+
+据公开报道，本次开放资源包括：
+
+主模型参数量
+
+20B
+
+世界动作模型 WAM
+
+Nano 模型
+
+8B
+
+较小规模版本
+
+首批真机数据
+
+288.02h
+
+1000小时开放计划的一部分
+
+数据质检算子
+
+60项
+
+配套数据规范
+
+核心技术架构
+
+简化架构：保持基础模型权重不变，通过改进 Agent 编排层提升系统表现。
+
+传统机器人模型遇到新任务时，往往需要重新采集数据、微调模型。而 Motubrain 2.0 尝试通过修改 Agent 的工具、技能和指令来提升整体能力。
+
+例如，机器人反复抓取杯子失败，系统可以分析失败日志，改进抓取前的定位流程，而不是立即重新训练整个动作模型。
+
+实验表现
+
+引入 Harness 后的已见指令任务成功率
+
+冻结模型权重，持续改进 Harness
+
+两组数字来自不同实验设置，不能直接横向比较。均为作者报告的真机实验结果。
+
+为什么重要： 机器人能力的提升不一定全部来自模型参数更新。Agent 工程、工具设计、记忆、失败恢复和技能管理，也可能成为重要的技术竞争方向。
+
+验证局限： 尚非独立第三方验证，不能认为机器人已经实现无限制自主学习。相关资源据报道采用 CC BY-NC-SA 4.0 许可，商业使用需要额外确认。
+
+原始来源： ·  ·  ·</div></details><div class="sources"><a href="https://www.motubrain.cn/zh/blog/motubrain-2/" target="_blank" rel="noopener noreferrer">官方技术报告</a><a href="https://github.com/shengshu-ai/Motubrain-2.0" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://huggingface.co/collections/GensPI/motubrain-20" target="_blank" rel="noopener noreferrer">Hugging Face</a><a href="https://www.infoq.cn/news/4vFAyqkyFFlgTZossQqF" target="_blank" rel="noopener noreferrer">开源报道</a></div></article><article data-report="2026-12-03" id="2026-12-03-04"><p class="meta">收录于 2026-12-03 日报</p><h3>未来动力连续完成三轮融资</h3><p class="lead">未来动力宣布连续完成天使轮、天使+轮及天使++轮融资，资金主要用于扩大产能和研发下一代产品，具体融资金额未披露。</p><p class="basis">日期依据：原日报标注的报道／公告日期；事件实际发生日未独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月2日09:45报道 · 中国 · 双臂操作机器人
+
+VLAI Robotics X1
+
+19,800 元起
+
+双臂操作机器人
+
+媒体报道的产品起售价
+
+未来动力宣布连续完成天使轮、天使+轮及天使++轮融资，资金主要用于扩大产能和研发下一代产品，具体融资金额未披露。
+
+媒体援引企业信息称，其相关机器人产品累计出货接近千台。
+
+为什么重要： 并不是所有具身智能应用都需要完整的人形机器人。对于桌面操作、数据采集和部分工业任务，低成本双臂平台可能更加实用。
+
+商业化判断： 出货量不等于自主劳动机器人的部署量，其中可能包括科研、数据采集及模型开发用途。企业盈利和交付数据尚未独立审计。
+
+学习建议： 理解双臂动作空间、多摄像头数据同步以及机器人控制接口。现阶段仍然不建议你急于购买硬件。
+
+来源： ·</div></details><div class="sources"><a href="https://www.gasgoo.com/robot/news/70479825-seeds-%E5%AE%A2%E6%88%B7%E5%90%8D%E5%8D%95%E8%A6%86%E7%9B%96%E5%8D%8E%E4%B8%BA-%E6%99%BA%E5%85%83/" target="_blank" rel="noopener noreferrer">盖世汽车报道</a><a href="https://www.d1robot.com/news/202612/00000235.html" target="_blank" rel="noopener noreferrer">第一机器人网</a></div></article><article data-report="2026-12-03" id="2026-12-03-01"><p class="meta">收录于 2026-12-03 日报</p><h3>小米发布 Xiaomi-Robotics-U1</h3><p class="lead">小米发布了一个340亿参数的自回归生成模型，可以根据机器人自身状态生成多视角画面，也可以通过自然语言指令同步编辑机器人头部、左腕和右腕摄像头的图像。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月2日发布 · 中国 · 开放代码与模型权重
+
+小米发布了一个340亿参数的自回归生成模型，可以根据机器人自身状态生成多视角画面，也可以通过自然语言指令同步编辑机器人头部、左腕和右腕摄像头的图像。
+
+模型支持材质迁移、物体替换、添加、移除和移动等操作。
+
+使用生成数据增强 VLA 后的实验表现
+
+五项真实机器人分布外任务平均成功率
+
+原始 XR-1
+
+11.1%
+
+XR-1 + U1
+
+82.2%
+
+提升71.1个百分点。数据来自论文作者报告，并非独立第三方评测。
+
+通俗技术原理
+
+假设我们采集了一组机器人拿起杯子的训练数据，但所有数据都来自同一个房间、同一张桌子。
+
+机器人可能错误地记住桌子的颜色，而不是真正学会如何抓取杯子。
+
+U1 可以生成不同的视觉环境，帮助机器人学习更加通用的特征。
+
+数据增强原理示意：在保持动作标签有效的前提下，增加视觉环境的多样性。
+
+为什么重要： 未来机器人训练可能不再完全依赖昂贵的真机数据采集，而是结合真实数据与生成数据进行训练。不过，生成画面仍需满足空间一致性和物理合理性。
+
+原始来源： ·</div></details><div class="sources"><a href="https://robotics.xiaomi.com/xiaomi-robotics-u1.html" target="_blank" rel="noopener noreferrer">小米官方项目主页</a><a href="https://arxiv.org/abs/2612.01730" target="_blank" rel="noopener noreferrer">技术论文</a></div></article></div></section><section id="d2026-12-01" class="day"><h2><time datetime="2026-12-01">12 / 01</time><small>2026</small></h2><div><article data-report="2026-12-03" id="2026-12-03-03"><p class="meta">收录于 2026-12-03 日报</p><h3>PoolBot：能够打完整局台球的人形机器人</h3><p class="lead">研究团队提出 PoolBot，通过分层规划与强化学习，让模拟环境中的 Unitree G1 人形机器人完成走位、瞄准、击球和下一轮规划。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月2日论文列表 · 12月1日原始提交 · 仿真与强化学习
+
+研究团队提出 PoolBot，通过分层规划与强化学习，让模拟环境中的 Unitree G1 人形机器人完成走位、瞄准、击球和下一轮规划。
+
+清完八个目标球的成功率
+
+79.1%
+
+512个随机测试布局
+
+击球方向误差中位数
+
+0.10°
+
+仿真实验结果
+
+技术原理： 高层规划器选择可执行的击球方案，低层强化学习策略负责走路和精确击球。击球方案还需要考虑机器人自身的运动能力。
+
+这体现了具身智能与普通人工智能的重要区别：知道最佳击球位置，并不意味着身体能够到达那个位置并准确完成击球。
+
+当前阶段： 仿真验证，不是真实人形机器人比赛。
+
+学习建议： 可以先用 Python 实现二维台球环境与击球规划，再研究强化学习控制。论文提供了代码链接，但尚未实际测试其安装与显存要求。
+
+原始来源： · 
+
+二、产业与商业化动态</div></details><div class="sources"><a href="https://arxiv.org/abs/2612.01696" target="_blank" rel="noopener noreferrer">论文</a><a href="https://github.com/Alice-in-oven/PoolBot" target="_blank" rel="noopener noreferrer">GitHub 项目</a></div></article><article data-report="2026-12-03" id="2026-12-03-02"><p class="meta">收录于 2026-12-03 日报</p><h3>WASD：让 Agent 修改机器人的「想象」</h3><p class="lead">WASD（Writing Agents Steer Dreams）提出一种新的 Agent 与世界动作模型（WAM）交互方式：Agent 不仅可以通过文字指导机器人，还可以修改模型预测的未来视觉状态，从而引导机器人纠正动作。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月2日论文列表 · 12月1日原始提交 · 世界动作模型
+
+这是今天我最推荐你深入阅读的论文。
+
+WASD（Writing Agents Steer Dreams）提出一种新的 Agent 与世界动作模型（WAM）交互方式：Agent 不仅可以通过文字指导机器人，还可以修改模型预测的未来视觉状态，从而引导机器人纠正动作。
+
+WASD 核心思想的简化示意。
+
+实验结果
+
+LIBERO-Recover 任务恢复成功率
+
+原始模型
+
+WASD-Zero
+
+进一步后训练的 WASD-Tune
+
+71.8%
+
+作者报告的基准结果，不代表任意真实环境中的成功率。
+
+为什么重要： Agent 擅长推理，但不适合直接进行高频电机控制；机器人动作模型擅长执行，却可能缺少复杂推理能力。WASD 尝试建立两者之间更有效的沟通接口。
+
+作者也指出，如果机器人本身没有掌握某项动作技能，仅靠 Agent 指导仍然无法解决所有失败。
+
+学习价值：★★★★★
+
+原始来源： ·</div></details><div class="sources"><a href="https://arxiv.org/abs/2612.02446" target="_blank" rel="noopener noreferrer">arXiv 论文</a><a href="https://wasd-tasl.github.io/" target="_blank" rel="noopener noreferrer">研究项目主页</a></div></article><article data-report="2026-12-02" id="2026-12-02-04"><p class="meta">收录于 2026-12-02 日报</p><h3>日本 Realworld 展示五指灵巧手物流分拣</h3><p class="lead">Realworld 在东京举行的法日商务峰会上，展示了搭载 RLDX-1 机器人基础模型的人形机器人，从传送带抓取包裹并放置到指定位置。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月1日 · 日本 · 机器人操作模型
+
+Realworld 在东京举行的法日商务峰会上，展示了搭载 RLDX-1 机器人基础模型的人形机器人，从传送带抓取包裹并放置到指定位置。
+
+该公司的技术路线涉及视觉、触觉和运动控制的联合训练。
+
+通俗原理： 摄像头告诉机器人包裹在哪里，触觉传感器帮助机器人判断是否抓稳，运动策略负责调整手指和手臂。
+
+当前阶段： 展会演示，尚不能确认实际生产环境中的连续自主运行能力。
+
+学习价值：★★★★☆ 未来可以重点研究视觉与触觉特征如何融合，但暂时不需要购买灵巧手。
+
+二、前沿论文与模型
+
+以下三篇论文出现在12月1日的论文资讯中，但 arXiv 原始提交日期为11月27日或30日，因此单独标注为近期研究，不算作过去24小时首次提交的论文。</div></details><div class="sources"><a href="https://www.physicalainews.jp/en/news/realworld-demonstrates-rldx-1-powered-humanoid-sorting-at-france-japan-4e543d" target="_blank" rel="noopener noreferrer">报道来源</a></div></article><article data-report="2026-12-02" id="2026-12-02-03"><p class="meta">收录于 2026-12-02 日报</p><h3>物理 AI 公司 RhOS 获得累计数亿元融资</h3><p class="lead">据 DoitNews 报道，RhOS 连续完成天使轮及 Pre-A 轮融资，投资方包括元璟资本、蚂蚁集团等，现阶段重点投入具身智能数据基础设施。</p><p class="basis">日期依据：原日报标注的报道／公告日期；事件实际发生日未独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月1日 · 中国 · 融资动态
+
+据 DoitNews 报道，RhOS 连续完成天使轮及 Pre-A 轮融资，投资方包括元璟资本、蚂蚁集团等，现阶段重点投入具身智能数据基础设施。
+
+技术意义： 机器人基础模型的发展很大程度上受制于高质量物理交互数据，而不仅是模型参数规模。
+
+当前阶段： 融资与研发投入，不能据此认定已实现成熟商业部署。</div></details><div class="sources"><a href="https://doitnews.cn/t/embodied-ai/" target="_blank" rel="noopener noreferrer">报道来源</a></div></article><article data-report="2026-12-02" id="2026-12-02-01"><p class="meta">收录于 2026-12-02 日报</p><h3>北京亦庄发布具身智能国际开源社区建设计划</h3><p class="lead">北京亦庄公布 E-Bot Day 2026 开发者大会成果，涉及国际开源社区建设、机器人训练场规范、灵巧手、强化学习环境和具身智能开发平台。</p><p class="basis">日期依据：原日报标注的报道／公告日期；事件实际发生日未独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月1日 15:10 · 中国 · 政府官方来源
+
+北京亦庄公布 E-Bot Day 2026 开发者大会成果，涉及国际开源社区建设、机器人训练场规范、灵巧手、强化学习环境和具身智能开发平台。
+
+大会同时发布负责任创新承诺，涉及隐私保护、安全、人在回路等问题。
+
+为什么重要： 具身智能正在从单个企业研发转向共享工具链、数据集和开发者生态。个人开发者进入这一领域的门槛有望降低。
+
+学习建议： 继续关注 LeRobot 等开源框架，优先学习通用的数据格式、模型接口和评估方法，而不是绑定某一家机器人的硬件。</div></details><div class="sources"><a href="https://www.beijing.gov.cn/ywdt/gzdt/202612/t20261201_4961665.html" target="_blank" rel="noopener noreferrer">北京市政府官方报道</a></div></article></div></section><section id="d2026-11-30" class="day"><h2><time datetime="2026-11-30">11 / 30</time><small>2026</small></h2><div><article data-report="2026-12-03" id="2026-12-03-05"><p class="meta">收录于 2026-12-03 日报</p><h3>逐际动力：机器人也可以安装「技能」</h3><p class="lead">逐际动力发布了 LimX Skill Store 技能商城、Skill Studio 技能工坊和 X-World 生态计划。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月2日20:38报道 · 活动于11月30日举行 · 中国
+
+逐际动力发布了 LimX Skill Store 技能商城、Skill Studio 技能工坊和 X-World 生态计划。
+
+现场展示了机器人取水递送、饮品服务、物品整理等任务。企业希望将机器人能力封装成可以生产、验证和分发的技能模块。
+
+通俗理解： 未来购买机器人之后，可能不需要更换整个模型，就能通过安装兼容的技能模块获得新的任务能力。
+
+机器人技能生态概念示意
+
+Skill Registry 技能注册中心
+
+技能描述、参数、适用条件、安全约束
+
+Embodied Agent
+
+理解任务、选择技能、执行并检查结果
+
+验证局限： 企业称部分取水任务为自主执行，但尚未独立核实长期运行可靠性。此次为近期活动的新报道，并非12月2日首次发布。
+
+学习价值：★★★★★
+
+未来具身智能行业可能不仅需要模型训练工程师，也需要机器人技能开发、Agent 应用开发和模型部署工程师。
+
+来源： ·</div></details><div class="sources"><a href="https://news.ifeng.com/c/8yXD6e4NIzz" target="_blank" rel="noopener noreferrer">每日经济新闻报道</a><a href="https://www.itbear.com.cn/html/2026-12/1606996.html" target="_blank" rel="noopener noreferrer">技能商城相关报道</a></div></article><article data-report="2026-12-02" id="2026-12-02-07"><p class="meta">收录于 2026-12-02 日报</p><h3>RoboMATCH：机器人学会在执行中打断错误动作</h3><p class="lead">RoboMATCH 将任务规划、动作生成和实时监控结合起来。当环境稳定时，机器人执行较长的动作序列；当发现异常时，则中断动作并重新规划。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">11月30日提交 · Agent 与机器人闭环控制
+
+RoboMATCH 将任务规划、动作生成和实时监控结合起来。当环境稳定时，机器人执行较长的动作序列；当发现异常时，则中断动作并重新规划。
+
+平均任务评分
+
+0.338 → 0.683
+
+动作决策批次数量
+
+减少24.6%
+
+以上为论文作者在六项 RoboDojo 操作任务上的实验结果，任务评分不是任务成功率。
+
+为什么重要： 机器人不能像普通聊天模型一样生成答案就结束，它需要持续检查自己的行动是否正确。
+
+学习价值：★★★★★ 这篇论文尤其契合 Agent 与具身智能结合的方向，可以先用 Python 在仿真环境中实现一个简化版监控与重新规划循环。</div></details><div class="sources"><a href="https://arxiv.org/abs/2611.40428" target="_blank" rel="noopener noreferrer">arXiv 原始论文</a></div></article><article data-report="2026-12-02" id="2026-12-02-06"><p class="meta">收录于 2026-12-02 日报</p><h3>Streaming Visual Memory：让机器人记住已经消失的视觉信息</h3><p class="lead">研究团队提出流式视觉记忆机制，将过去的多视角图像特征持续写入固定大小的记忆状态，而不是每次推理都重新处理全部历史图像。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">11月30日提交 · 世界模型与视觉记忆
+
+研究团队提出流式视觉记忆机制，将过去的多视角图像特征持续写入固定大小的记忆状态，而不是每次推理都重新处理全部历史图像。
+
+论文在六项 RoboDojo 记忆相关任务上报告了以下成功率：
+
+作者报告的基准实验，横条按0–25%范围绘制。整体成功率仍然较低。
+
+通俗理解： 人类不会把一整天看到的每一帧画面重新观看一遍，而是保留重要信息。机器人也可以尝试使用类似的压缩记忆机制。
+
+学习价值：★★★★★ 建议学习视觉 Token、Memory Token、Attention 和门控记忆更新机制。
+
+本地复现： 可以手写小型视觉记忆模块，完整世界动作模型暂不建议在12GB显存上训练。</div></details><div class="sources"><a href="https://arxiv.org/abs/2611.40433" target="_blank" rel="noopener noreferrer">arXiv 原始论文</a></div></article><article data-report="2026-12-01" id="2026-12-01-02"><p class="meta">收录于 2026-12-01 日报</p><h3>光象科技完成数亿元 Pre-A 轮融资</h3><p class="lead">据 DoitNews 报道，光象科技宣布完成数亿元 Pre-A 轮融资，由春华资本领投。其核心产品为工业具身智能机器人 Phi-Bot X1，报道提及该公司已获得汽车主机厂商业订单。</p><p class="basis">日期依据：原日报标注的报道／公告日期；事件实际发生日未独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">2026.11.30 · 中国 · 工业具身智能
+
+据 DoitNews 报道，光象科技宣布完成数亿元 Pre-A 轮融资，由春华资本领投。其核心产品为工业具身智能机器人 Phi-Bot X1，报道提及该公司已获得汽车主机厂商业订单。
+
+通俗理解： 传统工业机器人通常按照预先编写的程序重复执行任务，而具身智能机器人希望通过视觉感知与学习策略，适应更多工件和工作环境。
+
+为什么重要？ 汽车制造可能成为通用机器人走向商业化的重要试验场，因为工厂环境相对可控，任务效果也容易量化。
+
+真实性判断： 融资及订单信息来自媒体报道，尚未核实实际交付数量、连续运行时间和生产效率。获得订单不等于完成规模化部署。
+
+学习价值： 较高。可以在仿真环境中研究机械臂抓取、物体分拣以及不同位置下的任务成功率。</div></details><div class="sources"><a href="https://doitnews.cn/t/embodied-ai/" target="_blank" rel="noopener noreferrer">报道来源</a></div></article><article data-report="2026-12-01" id="2026-12-01-01"><p class="meta">收录于 2026-12-01 日报</p><h3>中国对部分机器人及相关技术实施出口管制</h3><p class="lead">据路透社报道，中国将从12月29日起，对符合特定技术条件的部分足式机器人、轮足机器人、机器人关节及相关软件技术实施出口管制。涉及的产品具有潜在军民两用属性，出口需要依法申请许可。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">2026.11.30 · 中国 · 产业政策
+
+据路透社报道，中国将从12月29日起，对符合特定技术条件的部分足式机器人、轮足机器人、机器人关节及相关软件技术实施出口管制。涉及的产品具有潜在军民两用属性，出口需要依法申请许可。
+
+为什么重要？ 机器人产业的竞争已经不仅仅是人工智能算法竞争，还涉及核心零部件、供应链和技术监管。未来机器人企业进行海外商业部署时，需要更加重视合规。
+
+这不意味着所有机器人或开源机器人软件都被禁止出口，具体范围需要以正式监管文件为准。
+
+学习价值： 了解机器人本体、执行器、运动控制软件与上层智能模型之间的关系。暂时不需要改变 LeRobot 学习路线。
+
+补充来源：</div></details><div class="sources"><a href="https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/" target="_blank" rel="noopener noreferrer">路透社原文</a><a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html" target="_blank" rel="noopener noreferrer">商务部官方政策说明</a></div></article></div></section><section id="d2026-11-29" class="day"><h2><time datetime="2026-11-29">11 / 29</time><small>2026</small></h2><div><article data-report="2026-12-02" id="2026-12-02-02"><p class="meta">收录于 2026-12-02 日报</p><h3>自变量机器人尝试 Agent + 具身基础模型开发模式</h3><p class="lead">自变量机器人举办的黑客松允许参赛者直接调用机器人基础模型 API，结合 Agent 和机器人本体构建应用，不需要现场采集数据或重新微调模型。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">12月1日媒体报道 · 中国 · 开发者生态
+
+自变量机器人举办的黑客松允许参赛者直接调用机器人基础模型 API，结合 Agent 和机器人本体构建应用，不需要现场采集数据或重新微调模型。
+
+据企业统计，30支参赛队伍在48小时内完成了近150个自行设计的任务。比赛于11月29日结束，属于今日报道的近期事件，而非过去24小时内新举办的活动。
+
+为什么重要： 这与大语言模型的发展路径很相似：开发者不一定需要自己训练基础模型，也可以通过调用模型接口开发上层应用。
+
+验证局限： 竞赛完成任务的数量来自企业统计，不代表真实家庭环境中的长期可靠性。
+
+学习价值：★★★★★
+
+你正在学习的 Agent 开发与具身智能，可以在这个方向上结合起来。尝试让 Agent 调用仿真机械臂的动作接口，并根据环境反馈重新规划任务。</div></details><div class="sources"><a href="https://www.thepaper.cn/newsDetail_forward_34594195" target="_blank" rel="noopener noreferrer">原始报道</a></div></article><article data-report="2026-12-01" id="2026-12-01-06"><p class="meta">收录于 2026-12-01 日报</p><h3>JOINS：太空机器人焊接实验</h3><p class="lead">太空机器人焊接实验载荷已经发射，NASA 预计于2027年3月开展相关实验，探索利用激光焊接、搅拌摩擦焊接等技术在太空中组装结构。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">2026.11.29 · 美国 · 特种作业机器人
+
+太空机器人焊接实验载荷已经发射，NASA 预计于2027年3月开展相关实验，探索利用激光焊接、搅拌摩擦焊接等技术在太空中组装结构。
+
+为什么重要？ 未来大型空间站、太空望远镜等设施，可能不再完全依赖地面组装，而是通过机器人在轨建设。
+
+当前阶段： 实验载荷发射，尚未完成在轨焊接验证。
+
+学习价值： 了解视觉质检、轨迹控制和反馈闭环。暂时不建议作为个人复现项目。</div></details><div class="sources"><a href="https://www.nasa.gov/technology/joining-demonstrations-in-space/" target="_blank" rel="noopener noreferrer">NASA 官方项目介绍</a></div></article><article data-report="2026-12-01" id="2026-12-01-04"><p class="meta">收录于 2026-12-01 日报</p><h3>Robots&#x27; Last Exam：机器人距离真正独立工作还有多远？</h3><p class="lead">一项名为 Robots&#x27; Last Exam 的初步评测，将机器人放入咖啡店、酒店、仓库等模拟工作环境，要求 AI 完成完整工作流程，而不只是执行单个抓取动作。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">2026.11.29 · 机器人能力评估 · 本期重点研究
+
+一项名为 Robots&#x27; Last Exam 的初步评测，将机器人放入咖啡店、酒店、仓库等模拟工作环境，要求 AI 完成完整工作流程，而不只是执行单个抓取动作。
+
+研究团队报告，参与测试的九个模型在模拟移动机器人控制模式下，均未完成任何一项完整工作流程。
+
+Claude Fable 5.2 在不同控制模式下的完整任务表现
+
+独立移动夹爪与相机
+
+5 / 16
+
+31.25% 成功率
+
+模拟移动机器人
+
+0 / 16
+
+0% 成功率
+
+研究团队初步仿真实验，不代表所有 VLA 模型的能力上限，也不是实地商业测试。
+
+通俗原理： 一个模型知道如何制作奶茶，并不代表它能够控制机械臂完成取杯子、倒茶、封口和交付等一系列物理操作。
+
+这就是数字智能与具身智能之间的差距。
+
+学习价值：非常高。 未来值得研究的不仅是 VLA，还包括长序列任务规划、动作执行验证、失败恢复及 Agent 与机器人策略的结合。
+
+ ·</div></details><div class="sources"><a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">研究项目主页</a><a href="https://robotics.world/news/robots-last-exam-zero-workflows-simulated-robot" target="_blank" rel="noopener noreferrer">评测报道</a></div></article><article data-report="2026-12-01" id="2026-12-01-03"><p class="meta">收录于 2026-12-01 日报</p><h3>三星计划在 CES 2027 展示首款人形机器人</h3><p class="lead">三星计划在明年1月公开人形机器人原型，目前重点研究灵巧手和全身运动控制，长期目标包括工业生产、家庭劳动和养老辅助。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">2026.11.29 · 韩国 · 工业与家庭机器人
+
+三星计划在明年1月公开人形机器人原型，目前重点研究灵巧手和全身运动控制，长期目标包括工业生产、家庭劳动和养老辅助。
+
+真正值得关注的是灵巧操作能力，而不是机器人的外观。机器人拿起一个杯子并不困难，但稳定操作不同形状、重量、材质的物体，是另一层次的问题。
+
+当前阶段： 原型展示及商业化规划，尚非规模化交付。
+
+学习建议： 了解关节位置控制、末端执行器控制与力控的区别。</div></details><div class="sources"><a href="https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/" target="_blank" rel="noopener noreferrer">路透社原文</a></div></article></div></section><section id="d2026-11-27" class="day"><h2><time datetime="2026-11-27">11 / 27</time><small>2026</small></h2><div><article data-report="2026-12-02" id="2026-12-02-05"><p class="meta">收录于 2026-12-02 日报</p><h3>Parvulus：仅约1000万参数的世界动作模型</h3><p class="lead">研究人员提出 Parvulus，一个仅有990万参数的语言条件机器人策略模型。训练时引入空间几何和物理动态预测作为辅助任务，推理时移除辅助解码器。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">11月27日提交 · 12月1日论文资讯推荐 · 本期重点
+
+研究人员提出 Parvulus，一个仅有990万参数的语言条件机器人策略模型。训练时引入空间几何和物理动态预测作为辅助任务，推理时移除辅助解码器。
+
+模型参数量
+
+9.9M
+
+约990万参数
+
+LIBERO 任务成功率
+
+90–92%
+
+作者报告的实验结果
+
+推理频率
+
+100+ Hz
+
+推理延迟
+
+不足10ms
+
+通俗理解： 让一个小模型在学习动作的同时学习空间关系与物理变化，从而提高模型内部特征的利用效率。
+
+为什么重要： 具身智能不一定只能依靠越来越大的模型，小模型也可能在特定任务中取得很好的效果。
+
+学习价值：★★★★★</div></details><div class="sources"><a href="https://arxiv.org/abs/2611.37870" target="_blank" rel="noopener noreferrer">arXiv 原始论文</a></div></article></div></section><section id="d2026-11-26" class="day"><h2><time datetime="2026-11-26">11 / 26</time><small>2026</small></h2><div><article data-report="2026-12-01" id="2026-12-01-05"><p class="meta">收录于 2026-12-01 日报</p><h3>蚂蚁灵波 LingBot-Navi：让机器人拥有空间记忆</h3><p class="lead">Robbyant 发布 LingBot-Navi，并提供推理代码、模型权重和数据集。配套的 LingBot-Map 2.0 则研究流式三维场景重建。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">2026.11.26 · 开源导航模型与数据集
+
+Robbyant 发布 LingBot-Navi，并提供推理代码、模型权重和数据集。配套的 LingBot-Map 2.0 则研究流式三维场景重建。
+
+传统机器人可能只根据当前摄像头画面判断环境，而空间记忆可以帮助机器人利用过去观察到的场景信息。
+
+原理示意：即使餐桌不在当前视野中，机器人也可以尝试利用历史场景信息规划路线。
+
+值得注意的是，LingBot-Map 2.0 已公开的基础模型并不包含完整技术报告中用于改善地图漂移的全部机制，不能直接认为开源版本能够复现所有宣传指标。
+
+学习价值： 适合未来研究家庭服务机器人、移动机器人和具身记忆。
+
+本地复现： 可以先阅读数据格式和推理代码；完整模型能否在12GB显存下运行尚未确认。
+
+ ·</div></details><div class="sources"><a href="https://github.com/Robbyant/lingbot-navi" target="_blank" rel="noopener noreferrer">导航模型 GitHub</a><a href="https://github.com/Robbyant/lingbot-map-v2" target="_blank" rel="noopener noreferrer">三维重建 GitHub</a></div></article></div></section><section id="d2026-11-18" class="day"><h2><time datetime="2026-11-18">11 / 18</time><small>2026</small></h2><div><article data-report="2026-12-01" id="2026-12-01-07"><p class="meta">收录于 2026-12-01 日报</p><h3>WEVO：利用世界模型训练 VLA</h3><p class="lead">学习价值：非常高。 世界模型与 VLA 的结合值得长期关注。不过，你目前不必尝试完整复现，可以先训练一个小型神经网络，根据当前状态和动作预测下一时刻状态，从最简单的世界模型入手。</p><p class="basis">日期依据：沿用原日报的事件／提交／发布日期，未重新独立核实</p><details><summary>阅读技术解读与验证局限</summary><div class="body">2026.11.18 · 前沿论文 · 重点技术推荐
+
+WEVO 探索利用动作条件视频世界模型作为强化学习环境，改善机器人全身移动与操作能力。
+
+世界模型辅助机器人训练的基本原理
+
+让机器人在学习到的虚拟环境中尝试行动，减少部分真实世界试错成本。
+
+论文报告的三项真实机器人任务平均成功率：
+
+论文作者报告的实验结果，尚非独立第三方验证。
+
+学习价值：非常高。 世界模型与 VLA 的结合值得长期关注。不过，你目前不必尝试完整复现，可以先训练一个小型神经网络，根据当前状态和动作预测下一时刻状态，从最简单的世界模型入手。
+
+ ·</div></details><div class="sources"><a href="https://arxiv.org/abs/2611.25251" target="_blank" rel="noopener noreferrer">原始论文</a><a href="https://qianzhong-chen.github.io/wevo.github.io/" target="_blank" rel="noopener noreferrer">研究项目主页</a></div></article></div></section><p id="empty" hidden>未找到匹配事件，请更换关键词或日报日期。</p></div></main><footer>更新于2026年12月4日（北京时间）。12月4日日报收录的是此前事件，因此事件轴没有虚构12月4日的新发布。<br>站点已迁移至 GitHub Pages；每日内容自动入库尚待接通。</footer><script>
+const search=document.querySelector('#search'),report=document.querySelector('#report');
+function filter(){let count=0;for(const a of document.querySelectorAll('article')){a.hidden=!(a.textContent.toLowerCase().includes(search.value.trim().toLowerCase())&&(!report.value||a.dataset.report===report.value));if(!a.hidden)count++}for(const d of document.querySelectorAll('.day'))d.hidden=![...d.querySelectorAll('article')].some(a=>!a.hidden);document.querySelector('#count').textContent=`显示 ${count} 条事件`;document.querySelector('#empty').hidden=count>0}search.addEventListener('input',filter);report.addEventListener('change',filter);
+</script></body></html>
