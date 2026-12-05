@@ -7,8 +7,8 @@ ROOT = Path(__file__).resolve().parent
 class TimelineTests(unittest.TestCase):
     def test_coverage_dates_and_sources(self):
         events = json.loads((ROOT / 'events.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(events), 24)
-        self.assertEqual(len({e['id'] for e in events}), 24)
+        self.assertGreaterEqual(len(events), 24)
+        self.assertEqual(len({e['id'] for e in events}), len(events))
         self.assertEqual([sum(e['reportDate'] == f'2026-12-{d:02}' for e in events) for d in range(1,5)], [7,7,5,5])
         build()
         page = (ROOT / 'index.html').read_text(encoding='utf-8')

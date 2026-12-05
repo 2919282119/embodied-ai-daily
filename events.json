@@ -36,7 +36,7 @@
     "date": "2026-11-26",
     "reportDate": "2026-12-01",
     "title": "蚂蚁灵波 LingBot-Navi：让机器人拥有空间记忆",
-    "body": "2026.11.26 · 开源导航模型与数据集\n\nRobbyant 发布 LingBot-Navi，并提供推理代码、模型权重和数据集。配套的 LingBot-Map 2.0 则研究流式三维场景重建。citeturn732449view1\n\n传统机器人可能只根据当前摄像头画面判断环境，而空间记忆可以帮助机器人利用过去观察到的场景信息。\n\n```svg\n<svg viewBox=\"0 0 340 178\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"12\" width=\"310\" height=\"150\" rx=\"5\" fill=\"#64748b\" fill-opacity=\".05\" stroke=\"#94a3b8\" /><path d=\"M125 12 V65 H210 V12 M125 162 V115 H210 V162\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" opacity=\".6\" /><rect x=\"30\" y=\"25\" width=\"70\" height=\"35\" rx=\"4\" fill=\"#64748b\" fill-opacity=\".18\" /><text x=\"65\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">沙发</text><rect x=\"246\" y=\"25\" width=\"60\" height=\"35\" rx=\"4\" fill=\"#64748b\" fill-opacity=\".18\" /><text x=\"276\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">餐桌</text><path d=\"M65 130 L65 90 L270 90 L270 65\" stroke=\"#0d9488\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" fill=\"none\" /><path d=\"M265 73 L270 65 L275 73\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2\" /><circle cx=\"65\" cy=\"130\" r=\"13\" fill=\"#0d9488\" /><rect x=\"59\" y=\"124\" width=\"12\" height=\"10\" rx=\"2\" fill=\"white\" /><circle cx=\"62\" cy=\"128\" r=\"1.2\" fill=\"#0d9488\" /><circle cx=\"68\" cy=\"128\" r=\"1.2\" fill=\"#0d9488\" /><text x=\"90\" y=\"148\" font-size=\"10\" fill=\"currentColor\">当前位置</text><text x=\"169\" y=\"83\" font-size=\"11\" fill=\"#0d9488\" text-anchor=\"middle\">利用历史空间记忆导航</text><circle cx=\"270\" cy=\"65\" r=\"4\" fill=\"#0d9488\" /></svg>\n```\n\n原理示意：即使餐桌不在当前视野中，机器人也可以尝试利用历史场景信息规划路线。\n\n值得注意的是，LingBot-Map 2.0 已公开的基础模型并不包含完整技术报告中用于改善地图漂移的全部机制，不能直接认为开源版本能够复现所有宣传指标。\n\n**学习价值：** 适合未来研究家庭服务机器人、移动机器人和具身记忆。\n\n**本地复现：** 可以先阅读数据格式和推理代码；完整模型能否在12GB显存下运行尚未确认。\n\nurl导航模型 GitHubhttps://github.com/Robbyant/lingbot-navi · url三维重建 GitHubhttps://github.com/Robbyant/lingbot-map-v2",
+    "body": "2026.11.26 · 开源导航模型与数据集\n\nRobbyant 发布 LingBot-Navi，并提供推理代码、模型权重和数据集。配套的 LingBot-Map 2.0 则研究流式三维场景重建。citeturn732449view1\n\n传统机器人可能只根据当前摄像头画面判断环境，而空间记忆可以帮助机器人利用过去观察到的场景信息。\n\n```svg\n<svg viewBox=\"0 0 340 178\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"12\" width=\"310\" height=\"150\" rx=\"5\" fill=\"#64748b\" fill-opacity=\".05\" stroke=\"#94a3b8\" /><path d=\"M125 12 V65 H210 V12 M125 162 V115 H210 V162\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" opacity=\".6\" /><rect x=\"30\" y=\"25\" width=\"70\" height=\"35\" rx=\"4\" fill=\"#64748b\" fill-opacity=\".18\" /><text x=\"65\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">沙发</text><rect x=\"246\" y=\"25\" width=\"60\" height=\"35\" rx=\"4\" fill=\"#64748b\" fill-opacity=\".18\" /><text x=\"276\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">餐桌</text><path d=\"M65 130 L65 90 L270 90 L270 65\" stroke=\"#0d9488\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" fill=\"none\" /><path d=\"M265 73 L270 65 L275 73\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2\" /><circle cx=\"65\" cy=\"130\" r=\"13\" fill=\"#0d9488\" /><rect x=\"59\" y=\"124\" width=\"12\" height=\"10\" rx=\"2\" fill=\"white\" /><circle cx=\"62\" cy=\"128\" r=\"1.2\" fill=\"#0d9488\" /><circle cx=\"68\" cy=\"128\" r=\"1.2\" fill=\"#0d9488\" /><text x=\"90\" y=\"148\" font-size=\"10\" fill=\"currentColor\">当前位置</text><text x=\"169\" y=\"83\" font-size=\"11\" fill=\"#0d9488\" text-anchor=\"middle\">利用历史空间记忆导航</text><circle cx=\"270\" cy=\"65\" r=\"4\" fill=\"#0d9488\" /></svg>\n```\n\n原理示意：即使餐桌不在当前视野中，机器人也可以尝试利用历史场景信息规划路线。\n\n值得注意的是，LingBot-Map 2.0 已公开的基础模型并不包含完整技术报告中用于改善地图漂移的全部机制，不能直接认为开源版本能够复现所有宣传指标。\n\n**学习价值：** 适合未来研究家庭服务机器人、移动机器人和具身记忆。\n\n**本地复现：** 可以先阅读数据格式和推理代码；完整模型的消费级显卡运行要求尚未确认。\n\nurl导航模型 GitHubhttps://github.com/Robbyant/lingbot-navi · url三维重建 GitHubhttps://github.com/Robbyant/lingbot-map-v2",
     "dateBasis": "沿用原日报的事件／提交／发布日期，未重新独立核实"
   },
   {
@@ -100,7 +100,7 @@
     "date": "2026-11-30",
     "reportDate": "2026-12-02",
     "title": "Streaming Visual Memory：让机器人记住已经消失的视觉信息",
-    "body": "11月30日提交 · 世界模型与视觉记忆\n\n研究团队提出流式视觉记忆机制，将过去的多视角图像特征持续写入固定大小的记忆状态，而不是每次推理都重新处理全部历史图像。\n\n论文在六项 RoboDojo 记忆相关任务上报告了以下成功率：\n\n作者报告的基准实验，横条按0–25%范围绘制。整体成功率仍然较低。\n\n\n\n**通俗理解：** 人类不会把一整天看到的每一帧画面重新观看一遍，而是保留重要信息。机器人也可以尝试使用类似的压缩记忆机制。\n\n**学习价值：★★★★★** 建议学习视觉 Token、Memory Token、Attention 和门控记忆更新机制。\n\n**本地复现：** 可以手写小型视觉记忆模块，完整世界动作模型暂不建议在12GB显存上训练。\n\nurlarXiv 原始论文https://arxiv.org/abs/2611.40433",
+    "body": "11月30日提交 · 世界模型与视觉记忆\n\n研究团队提出流式视觉记忆机制，将过去的多视角图像特征持续写入固定大小的记忆状态，而不是每次推理都重新处理全部历史图像。\n\n论文在六项 RoboDojo 记忆相关任务上报告了以下成功率：\n\n作者报告的基准实验，横条按0–25%范围绘制。整体成功率仍然较低。\n\n\n\n**通俗理解：** 人类不会把一整天看到的每一帧画面重新观看一遍，而是保留重要信息。机器人也可以尝试使用类似的压缩记忆机制。\n\n**学习价值：★★★★★** 建议学习视觉 Token、Memory Token、Attention 和门控记忆更新机制。\n\n**本地复现：** 可以手写小型视觉记忆模块，完整世界动作模型训练需确认计算资源。\n\nurlarXiv 原始论文https://arxiv.org/abs/2611.40433",
     "dateBasis": "沿用原日报的事件／提交／发布日期，未重新独立核实"
   },
   {
@@ -190,5 +190,61 @@
     "title": "Forgis 联合 NVIDIA 推进工业机器人力控数据采集",
     "body": "瑞士苏黎世 · 12月2日社区公告 · 12月3日资讯收录\n\nForgis 与 NVIDIA 计划于12月11日至13日举行 Physical AI Hackathon，使用真实工业机器人开展线缆插入、装配及检测任务。\n\n活动计划记录力与扭矩数据，并将实验记录整理为开放数据集和评测基准。citeturn750103search5\n\n**为什么力控非常重要？**\n\n精密插接任务中的力反馈原理示意。\n\n人类闭着眼睛也能通过手部触觉感受到插头是否对准，而机器人如果仅依靠视觉，可能无法判断零件是否卡住。\n\n未来高精度工业机器人需要融合视觉、触觉、力传感器和运动控制数据。\n\n**当前阶段：** 活动预告，尚未举行，相关数据集也尚未正式开放，不能视为已经发布的训练资源。\n\n**本地学习建议：** 使用 MuJoCo 模拟机械臂接触物体的过程，尝试记录接触力、位置、姿态和动作，理解视觉之外的 Observation 数据。\n\n原始来源：urlOpen Robotics 社区活动公告https://discourse.openrobotics.org/t/forgis-x-nvidia-physical-ai-hackathon-zurich-11-13-dec/60508",
     "dateBasis": "原日报标注的报道／公告日期；事件实际发生日未独立核实"
+  },
+  {
+    "id": "2026-12-05-01",
+    "date": "2026-12-04",
+    "reportDate": "2026-12-05",
+    "title": "DeepSeek、Moonshot 探索物理人工智能",
+    "body": "报道于2026-12-04；具体业务启动日期未知\n\n金融时报报道两家公司探索 Physical AI，DeepSeek 创始人此前接触多家机器人企业负责人。通用模型可负责语义推理和规划，Agent 编排动作技能，控制器执行。意义在于通用模型企业可能进入机器人高层智能。尚无正式专用模型或商业产品发布确认，原报道全文不可访问，仅据检索摘要。建议实现多模态 Agent 调用仿真技能。\n\nurlFinancial Timeshttps://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de",
+    "dateBasis": "报道于2026-12-04；具体业务启动日期未知"
+  },
+  {
+    "id": "2026-12-05-02",
+    "date": "2026-12-04",
+    "reportDate": "2026-12-05",
+    "title": "千问·店小二：酒店具身智能 Agent",
+    "body": "12月4日报道；12月5日企业消息转载；合作实际日期未独立核实\n\n蚂蚁、千问办公与原力无限联合探索酒店接待、入住、洗烘和取送服务。数字员工负责业务理解与系统操作，AtomBrain 负责环境感知及物理执行。意义是将数字业务与现实任务连接。属于合作及场景探索，缺少长期成功率、接管率和成本验证。建议模拟入住、配送和电梯工具调用。\n\nurl盖世汽车https://auto.gasgoo.com/news/202612/4I70480113C601.shtml · url企业消息转载https://www.zidonghua.com.cn/news/program/424314.html",
+    "dateBasis": "12月4日报道；12月5日企业消息转载；合作实际日期未独立核实"
+  },
+  {
+    "id": "2026-12-05-03",
+    "date": "2026-12-03",
+    "reportDate": "2026-12-05",
+    "title": "SnowBall：机器人经验记忆",
+    "body": "12月3日原始提交；12月4日论文列表\n\n冻结执行VLM，记忆 Agent 从成功失败日志提炼适用条件、检索经验并持续修订。作者报告 RoboDojo 四任务平均成功率27.3%升至35.5%；UR真机11/20升至14/20，ARX 7/20升至9/20。并非独立复现，绝对成功率仍有限。建议用Python与JSON实现条件经验库、反馈和失败恢复，无需训练大型模型。\n\nurlarXiv论文https://arxiv.org/abs/2612.05284",
+    "dateBasis": "12月3日原始提交；12月4日论文列表"
+  },
+  {
+    "id": "2026-12-05-04",
+    "date": "2026-12-03",
+    "reportDate": "2026-12-05",
+    "title": "Next-WAM：统一语言、视觉预测与动作",
+    "body": "12月3日原始提交（索引记录）；12月4日论文列表\n\n使用理解、视觉、动作三个专业模块并借助联合注意力交换信息；训练使用未来图像监督，动作推理不必生成未来画面，有助减少推理开销。作者报告LIBERO、LIBERO-Plus及真机评估，未独立复现，完整代码权重开放未确认。建议在小型Transformer中加入动作头和未来状态预测辅助头。\n\nurlarXiv论文https://arxiv.org/abs/2612.05971",
+    "dateBasis": "12月3日原始提交（索引记录）；12月4日论文列表"
+  },
+  {
+    "id": "2026-12-05-05",
+    "date": "2026-12-04",
+    "reportDate": "2026-12-05",
+    "title": "Mini Pupper v4：ROS 2 与强化学习",
+    "body": "12月4日项目社区公告\n\n展示四足机器人障碍路线，上层ROS 2导航规划与下层强化学习步态控制解耦。意义是经典规划与学习控制互补。团队演示并非长期可靠性评估，也不是整个项目首次开源。建议阅读MuJoCo仿真及ROS接口，从小规模仿真开始。\n\nurlOpen Robotics社区https://discourse.openrobotics.org/t/mini-pupper-v4-on-an-obstacle-course-ros-2-navigation-with-a-reinforcement-learned-walk/60564 · urlGitHubhttps://github.com/mangdangroboticsclub/mini_pupper",
+    "dateBasis": "12月4日项目社区公告"
+  },
+  {
+    "id": "2026-12-05-06",
+    "date": "2026-12-04",
+    "reportDate": "2026-12-05",
+    "title": "微亿智造登陆港交所",
+    "body": "12月4日上市\n\n公司于港交所上市，代码03275；媒体报道2026年前五月营收约4.24亿元，同比增长22.6%。意义是可通过公开财务观察工业具身智能商业化。上市和收入不是通用自主控制验证，也不代表收入全部来自人形机器人。建议关注工业视觉、缺陷检测、操作策略和系统集成。\n\nurl澎湃新闻https://m.thepaper.cn/newsDetail_forward_34624082 · url国际金融报https://www.ifnews.com/article/2026/12/04/891928.html",
+    "dateBasis": "12月4日上市"
+  },
+  {
+    "id": "2026-12-05-07",
+    "date": "2026-12-02",
+    "reportDate": "2026-12-05",
+    "title": "三菱地所人形机器人荷役试验",
+    "body": "12月2日官方公告；试验11月已启动，确切日期未披露；12月4日新报道\n\n试验11月开始，采用AGIBOT双足A3 Ultra和轮式G2，媒体报道单臂额定负载分别为1公斤、5公斤。意义是按场景比较移动底盘、负载及操作能力。初期试验非规模化自主部署。建议研究仿真移动操作、导航与抓取协同。\n\nurl三菱地所公告https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot · urlImpress Watchhttps://www.watch.impress.co.jp/docs/news/2161527.html",
+    "dateBasis": "12月2日官方公告；试验11月已启动，确切日期未披露；12月4日新报道"
   }
 ]
