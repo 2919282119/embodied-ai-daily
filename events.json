@@ -246,5 +246,45 @@
     "title": "三菱地所人形机器人荷役试验",
     "body": "12月2日官方公告；试验11月已启动，确切日期未披露；12月4日新报道\n\n试验11月开始，采用AGIBOT双足A3 Ultra和轮式G2，媒体报道单臂额定负载分别为1公斤、5公斤。意义是按场景比较移动底盘、负载及操作能力。初期试验非规模化自主部署。建议研究仿真移动操作、导航与抓取协同。\n\nurl三菱地所公告https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot · urlImpress Watchhttps://www.watch.impress.co.jp/docs/news/2161527.html",
     "dateBasis": "12月2日官方公告；试验11月已启动，确切日期未披露；12月4日新报道"
+  },
+  {
+    "id": "2026-12-06-01",
+    "date": "2026-12-05",
+    "reportDate": "2026-12-06",
+    "title": "自变量机器人进入马来西亚邮政物流场景",
+    "body": "报道日期；实际签约日期未披露\n\n36氪出海报道获得马来西亚邮政客户，订单规模、型号及作业环节未披露。物流需要视觉、抓取和调度协作；客户进展不等于规模化自主部署。建议仿真分拣。原始文章未取得，仅有报道索引。\n\nurl报道索引https://roboairadar.com/news/cmx9ttdo303hahl1ku4439ktg",
+    "dateBasis": "报道日期；实际签约日期未披露"
+  },
+  {
+    "id": "2026-12-06-02",
+    "date": "2026-12-03",
+    "reportDate": "2026-12-06",
+    "title": "Steel 0.3.0 与笔记本策略训练",
+    "body": "版本发布日期；12月5日相关展示\n\nSteel 支持 Apple Silicon；开发者报告运动跟踪训练5分钟92.5%、10分钟95%，迁移CPU MuJoCo为90%。特定任务结果非通用成功率，未独立复现。高效仿真可降低训练成本；建议探索适配自身硬件的仿真后端。\n\nurl官方文档https://steel.skild.ai/changelog/",
+    "dateBasis": "版本发布日期；12月5日相关展示"
+  },
+  {
+    "id": "2026-12-06-03",
+    "date": "2026-12-03",
+    "reportDate": "2026-12-06",
+    "title": "SmolVLA 与 Diffusion Policy 对照",
+    "body": "arXiv原始提交日期\n\nPushT实验比较450M参数SmolVLA与从零训练的Diffusion Policy；相同步数成功率42%与10%，适配视觉编码器后68%；等计算量时默认优势可能消失。作者报告，非独立复现。建议比较训练时间、显存、成功率和扰动鲁棒性。\n\nurlarXivhttps://arxiv.org/abs/2612.05650",
+    "dateBasis": "arXiv原始提交日期"
+  },
+  {
+    "id": "2026-12-06-04",
+    "date": "2026-12-03",
+    "reportDate": "2026-12-06",
+    "title": "AWARE 自适应具身推理",
+    "body": "arXiv原始提交日期\n\n通过自蒸馏选择与动作相关的简短推理，作者报告仿真推理单元最多减少30%，WidowX真机减少40.85%，不等于延迟下降比例。建议实现普通动作快速决策、异常时复杂推理的Agent。\n\nurlarXivhttps://arxiv.org/abs/2612.05733",
+    "dateBasis": "arXiv原始提交日期"
+  },
+  {
+    "id": "2026-12-06-05",
+    "date": "2026-12-03",
+    "reportDate": "2026-12-06",
+    "title": "Memo 真实家庭 Beta",
+    "body": "官方博客发布日期；测试自秋季开始\n\nSunday报告20户、1860件衣物、121次折衣任务，99.8%任务时间无遥操作。时间占比非成功率；企业自报、有限Beta，非公开销售或通用家务能力。柔性物体操作难度高，建议先研究刚性物体模仿学习。\n\nurl官方博客https://www.sunday.ai/blog/beta",
+    "dateBasis": "官方博客发布日期；测试自秋季开始"
   }
 ]
